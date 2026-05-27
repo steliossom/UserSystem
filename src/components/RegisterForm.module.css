@@ -1,0 +1,101 @@
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    border: none;
+    background: #f1f1f1;
+}
+
+input:focus {
+    background-color: #ddd;
+    outline: none;
+}
+
+.wrapper {
+    position: relative;
+    width: 100%;
+
+}
+
+.formGroup {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.error {
+  color: red;
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+.eyeButton {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    right: 10px;
+    top: 20%;
+}
+
+.eyeButton:hover {
+    transform: translateY(-10%) scale(1.02);
+}
+
+.registerButton {
+    display: block;
+    margin: 10px auto;
+    /* κεντράρει*/
+    padding: 15px 15px;
+    /* ύψος και πλάτος button */
+    font-size: 16px;
+    /* μεγαλύτερο κείμενο */
+    cursor: pointer;
+    /* δείχνει pointer όταν περνάς πάνω */
+    border: none;
+    border-radius: 8px;
+    background-color: blue;
+    color: white;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+/* Hover state */
+.registerButton:hover {
+    background-color: #0003b3; /* πιο σκούρο μπλε */
+    transform: scale(1.02); /* μικρό effect */
+}
+
+/* Focus state για accessibility */
+.registerButton:focus {
+    outline: 3px solid #80bdff; /* εμφανές focus */
+    outline-offset: 2px;
+}
+
+/* Active state (κλικ) */
+.registerButton:active {
+    background-color: #004085; /* ακόμα πιο σκούρο */
+}
+
+.indexButton {
+    position: fixed;
+    display: block;
+    border: none;
+    background-color: transparent;
+    top: 1px;
+    left: 1px;
+    cursor: pointer;
+    padding: 5px 10px;
+    font-size: 20px;
+}
+
+.indexButton:hover {
+    background-color: rgb(220, 220, 220);
+    transform: scale(1.02);
+}

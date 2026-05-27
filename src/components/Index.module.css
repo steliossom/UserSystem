@@ -1,0 +1,36 @@
+.loginButton {
+    position: fixed;
+    top: 0px;
+    right: 120px;
+    display: block;
+    margin: 10px auto;
+    /* κεντράρει*/
+    padding: 15px 15px;
+    /* ύψος και πλάτος button */
+    font-size: 16px;
+    /* μεγαλύτερο κείμενο */
+    cursor: pointer;
+    /* δείχνει pointer όταν περνάς πάνω */
+    border: none;
+    border-radius: 8px;
+    background-color: blue;
+    color: white;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+/* Hover state */
+.loginButton:hover {
+    background-color: #0003b3; /* πιο σκούρο μπλε */
+    transform: scale(1.02); /* μικρό effect */
+}
+
+/* Focus state για accessibility */
+.loginButton:focus {
+    outline: 3px solid #80bdff; /* εμφανές focus */
+    outline-offset: 2px;
+}
+
+/* Active state (κλικ) */
+.loginButton:active {
+    background-color: #004085; /* ακόμα πιο σκούρο */
+}

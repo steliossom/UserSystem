@@ -1,0 +1,38 @@
+.backButton {
+    position: absolute;
+    top: 5px;
+    left: 210px;
+    border: none;
+    padding: 10px 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+
+}
+
+.backButton:hover {
+    transform: scale(1.02);
+}
+
+
+.updateButton,
+.changePasswordButton,
+.privacyPolicyButton {
+    position: relative;
+    top: 150px; /* ή 160px για το δεύτερο */
+    width: 800px;          /* σταθερό πλάτος */
+    height: 40px;          /* σταθερό ύψος */
+    padding: 10px;         /* μικρό padding */
+    background-color: transparent;
+    color: black;
+    cursor: pointer;
+    box-sizing: border-box; /* για σωστό υπολογισμό */
+    border: none;
+}
+
+.updateButton:hover,
+.changePasswordButton:hover,
+.privacyPolicyButton:hover {
+    transform: scale(1.02);
+
+}

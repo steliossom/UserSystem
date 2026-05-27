@@ -1,0 +1,80 @@
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+.backButton {
+    position: absolute;
+    top: 5px;
+    left: 210px;
+    border: none;
+    padding: 10px 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+
+}
+
+.backButton:hover {
+    transform: scale(1.02);
+}
+
+.profilePhoto {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    border: none;
+    background: #f1f1f1;
+}
+
+input:focus {
+    background-color: #ddd;
+    outline: none;
+}
+
+.updateButton {
+    display: block;
+    margin: 10px auto;
+    /* κεντράρει*/
+    padding: 15px 15px;
+    /* ύψος και πλάτος button */
+    font-size: 16px;
+    /* μεγαλύτερο κείμενο */
+    cursor: pointer;
+    /* δείχνει pointer όταν περνάς πάνω */
+    border: none;
+    border-radius: 8px;
+    background-color: blue;
+    color: white;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+/* Hover state */
+.updateButton:hover {
+    background-color: #0003b3;
+    /* πιο σκούρο μπλε */
+    transform: scale(1.02);
+    /* μικρό effect */
+}
+
+/* Focus state για accessibility */
+.updateButton:focus {
+    outline: 3px solid #80bdff;
+    /* εμφανές focus */
+    outline-offset: 2px;
+}
+
+/* Active state (κλικ) */
+.updateButton:active {
+    background-color: #004085;
+    /* ακόμα πιο σκούρο */
+}
